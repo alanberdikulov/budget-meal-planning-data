@@ -1,0 +1,9 @@
+plan,group,weekly_4person,weekly_living_alone,source
+Thrifty,Male 20-50,73.70,88.44,"USDA FNA, Official USDA Thrifty Food Plan: U.S. Average, October 2026 (issued Nov 2026)"
+Low-Cost,Male 19-50,73.50,88.20,"USDA FNA, Official USDA Food Plans: Cost of Food at Home at Three Levels, U.S. Average, October 2026"
+Moderate-Cost,Male 19-50,92.10,110.52,"same"
+Liberal,Male 19-50,112.30,134.76,"same"
+Thrifty,Female 20-50,58.70,70.44,"same as Thrifty above"
+Low-Cost,Female 19-50,63.90,76.68,"same"
+Moderate-Cost,Female 19-50,77.80,93.36,"same"
+Liberal,Female 19-50,99.30,119.16,"same"

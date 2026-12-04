@@ -1,0 +1,20 @@
+nutrient,nid,unit,scope,male_L,male_U,female_L,female_U,source
+energy,1008,kcal,daily,2400,2800,1800,2200,DGA 2020-2025 estimated energy needs (moderately active; age 19-30) +/-200 kcal
+protein,1003,g,daily,56,,46,,DRI RDA
+carbohydrate,1005,g,daily,130,,130,,DRI RDA
+sodium,1093,mg,daily,,2300,,2300,DRI chronic disease risk reduction intake
+calcium,1087,mg,weekly,1000,2500,1000,2500,DRI RDA / UL
+iron,1089,mg,weekly,8,45,18,45,DRI RDA / UL
+magnesium,1090,mg,weekly,400,,310,,DRI RDA (UL applies to supplements only)
+potassium,1092,mg,weekly,3400,,2600,,DRI AI
+zinc,1095,mg,weekly,11,40,8,40,DRI RDA / UL
+vitamin_a,1106,ug RAE,weekly,900,,700,,DRI RDA (UL applies to preformed retinol only)
+vitamin_c,1162,mg,weekly,90,2000,75,2000,DRI RDA / UL
+vitamin_e,1109,mg,weekly,15,1000,15,1000,DRI RDA / UL
+vitamin_k,1185,ug,weekly,120,,90,,DRI AI
+thiamin,1165,mg,weekly,1.2,,1.1,,DRI RDA
+riboflavin,1166,mg,weekly,1.3,,1.1,,DRI RDA
+niacin,1167,mg,weekly,16,,14,,DRI RDA
+vitamin_b6,1175,mg,weekly,1.3,100,1.3,100,DRI RDA / UL
+folate,1190,ug DFE,weekly,400,,400,,DRI RDA
+vitamin_b12,1178,ug,weekly,2.4,,2.4,,DRI RDA

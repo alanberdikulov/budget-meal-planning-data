@@ -1,0 +1,5 @@
+store,location,factor_vs_boston_avg,source
+Market Basket,"Somerville (Union Sq), ~1 mi from Cambridge",0.85,"Checkbook Boston-area supermarket survey, Nov 2025: 15% below all-store average"
+Trader Joe's,"Cambridge (Memorial Dr)",0.98,"Checkbook Nov 2025: about the same as Wegmans and Shaw's (Wegmans = Market Basket x 1.15)"
+Star Market,"Cambridge (Porter Sq, Central Sq)",0.98,"Assumed equal to Shaw's (same Albertsons chain); Checkbook Nov 2025: Shaw's about the same as Wegmans"
+Whole Foods,"Cambridge (Prospect St, River St, Fresh Pond)",1.17,"Checkbook Nov 2025: 17% above all-store average"
